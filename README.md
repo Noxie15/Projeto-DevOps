@@ -11,6 +11,6 @@ Este projeto tem como objetivo implementar práticas e ferramentas de DevOps par
 Este projeto está licenciado sob a [MIT License](LICENSE).
 ## Aprendizados
 
-Durante o desenvolvimento deste projeto, foram adquiridos conhecimentos sobre integração contínua, entrega contínua, automação de processos e monitoramento de sistemas. Esses aprendizados contribuem para a melhoria da eficiência e qualidade no ciclo de vida do software.
+Durante o desenvolvimento deste projeto, foram adquiridos conhecimentos sobre integração contínua, entrega contínua, automação de processos e monitoramento de sistemas. Esses aprendizados contribuem para a melhoria da desempenho e qualidade no ciclo de vida do software.
 ---
 *Última atualização: Outubro de 2023*
